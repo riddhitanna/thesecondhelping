@@ -266,6 +266,25 @@
   .work-main .vault-benefit p{font-family:var(--sans);font-size:1rem;line-height:1.6;color:var(--ink-soft);margin:0;max-width:none;}
   @media (max-width:760px){.vault-benefits{grid-template-columns:1fr;}}
 
+  .time-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(1.6rem,4vw,3rem);margin:2rem 0;}
+  .time-col h3,.time-h{font-family:var(--display);font-weight:500;font-size:var(--step-2);line-height:1.2;color:var(--ink);margin:0 0 .5rem;}
+  .work-main .time-col p{font-family:var(--sans);font-size:1rem;line-height:1.5;color:var(--ink-soft);margin:0 0 1rem;max-width:none;}
+  .time-chart{display:block;width:100%;height:auto;font-family:var(--sans);}
+  .time-chart .g{stroke:var(--rule-soft);stroke-width:1;}
+  .time-chart .t{font-size:11px;fill:var(--ink-faint);}
+  .time-chart .n{font-size:12px;fill:var(--ink-soft);}
+  .time-chart .l{fill:none;stroke-width:2;stroke-linejoin:round;}
+  .time-chart .a{opacity:.14;}
+  .time-chart.is-diy .l{stroke:var(--ink-soft);}
+  .time-chart.is-diy .a{fill:var(--ink-soft);}
+  .time-chart.is-me .l{stroke:var(--accent);}
+  .time-chart.is-me .a{fill:var(--accent);}
+  .time-list{margin:0 0 1rem;padding-left:1.1rem;font-family:var(--sans);font-size:1rem;line-height:1.6;color:var(--ink-soft);}
+  .work-main .time-col p.time-total{font-family:var(--display);font-weight:500;font-size:var(--step-3);line-height:1.15;border-top:1px solid var(--rule);padding-top:1rem;margin:0;}
+  .work-main .time-col p.time-total.is-diy{color:var(--ink-soft);}
+  .work-main .time-col p.time-total.is-me{color:var(--accent);}
+  @media (max-width:760px){.time-compare{grid-template-columns:1fr;}}
+
   ul.work-list{margin:0 0 1.3em;padding:0;list-style:none;max-width:var(--measure);font-family:var(--sans);}
   ul.work-list li{position:relative;padding-left:1.5rem;margin-bottom:.7em;color:var(--ink);}
   ul.work-list li::before{content:"";position:absolute;left:0;top:.8em;width:.7rem;height:1px;background:var(--accent);}
@@ -378,6 +397,45 @@
       <h2 class="work-h">How I work</h2>
       <p class="plain">I understand you're busy building your business.</p>
       <p class="plain">You can give me a short call, a few voice notes, or a doc with rough ideas / brain dump and I'll take it from there. I'll convert it into <strong>a newsletter worth reading, in your voice.</strong></p>
+
+      <div class="time-compare">
+        <div class="time-col">
+          <h3>Writing it yourself</h3>
+          <p>Another job, on top of the one you have.</p>
+          <svg class="time-chart is-diy" viewBox="0 0 420 256" role="img" aria-label="Doing it yourself: about 8 hours in the first week, then 4 hours every week">
+            <line class="g" x1="44" x2="410" y1="210" y2="210"/><text class="t" x="36" y="214" text-anchor="end">0</text><line class="g" x1="44" x2="410" y1="150" y2="150"/><text class="t" x="36" y="154" text-anchor="end">3</text><line class="g" x1="44" x2="410" y1="90" y2="90"/><text class="t" x="36" y="94" text-anchor="end">6</text><line class="g" x1="44" x2="410" y1="30" y2="30"/><text class="t" x="36" y="34" text-anchor="end">9</text><text class="t" x="44.0" y="228" text-anchor="middle">0</text><text class="t" x="135.5" y="228" text-anchor="middle">3</text><text class="t" x="227.0" y="228" text-anchor="middle">6</text><text class="t" x="318.5" y="228" text-anchor="middle">9</text><text class="t" x="410.0" y="228" text-anchor="middle">12</text>
+            <polygon class="a" points="44,210 44,210 65.35,50 80.6,130 410,130 410,210"/><polyline class="l" points="44,210 65.35,50 80.6,130 410,130"/>
+            <text class="n" x="92" y="62">Setup, strategy and</text><text class="n" x="92" y="78">learning curve</text><text class="n" x="210" y="118">4 hours of work, every week</text>
+            <text class="t" x="227" y="250" text-anchor="middle">Weeks</text>
+            <text class="t" transform="translate(12 120) rotate(-90)" text-anchor="middle">Hours per week</text>
+          </svg>
+        </div>
+        <div class="time-col">
+          <h3>Working with me</h3>
+          <p>Built to take as little of your time as possible.</p>
+          <svg class="time-chart is-me" viewBox="0 0 420 256" role="img" aria-label="Working with me: about 2 hours in the first week, then 30 minutes a week">
+            <line class="g" x1="44" x2="410" y1="210" y2="210"/><text class="t" x="36" y="214" text-anchor="end">0</text><line class="g" x1="44" x2="410" y1="150" y2="150"/><text class="t" x="36" y="154" text-anchor="end">3</text><line class="g" x1="44" x2="410" y1="90" y2="90"/><text class="t" x="36" y="94" text-anchor="end">6</text><line class="g" x1="44" x2="410" y1="30" y2="30"/><text class="t" x="36" y="34" text-anchor="end">9</text><text class="t" x="44.0" y="228" text-anchor="middle">0</text><text class="t" x="135.5" y="228" text-anchor="middle">3</text><text class="t" x="227.0" y="228" text-anchor="middle">6</text><text class="t" x="318.5" y="228" text-anchor="middle">9</text><text class="t" x="410.0" y="228" text-anchor="middle">12</text>
+            <polygon class="a" points="44,210 44,210 65.35,170 80.6,200 410,200 410,210"/><polyline class="l" points="44,210 65.35,170 80.6,200 410,200"/>
+            <text class="n" x="88" y="168">Kickoff call</text><text class="n" x="190" y="172">30 minutes a week: a call,</text><text class="n" x="190" y="188">voice notes or a doc</text>
+            <text class="t" x="227" y="250" text-anchor="middle">Weeks</text>
+            <text class="t" transform="translate(12 120) rotate(-90)" text-anchor="middle">Hours per week</text>
+          </svg>
+        </div>
+      </div>
+
+      <h3 class="time-h">How much of your time it takes to publish your first 12 issues</h3>
+      <div class="time-compare">
+        <div class="time-col">
+          <p class="plan-kicker">On your own</p>
+          <ul class="time-list"><li>10 hours to get set up.</li><li>4 hours per issue.</li></ul>
+          <p class="time-total is-diy">50+ hours</p>
+        </div>
+        <div class="time-col">
+          <p class="plan-kicker">With me</p>
+          <ul class="time-list"><li>2 hours to get started.</li><li>30 minutes per issue.</li></ul>
+          <p class="time-total is-me">8 hours</p>
+        </div>
+      </div>
 
       <p class="plain">Choose from one of the plans below to get started with building your personal knowledge vault.</p>
 
